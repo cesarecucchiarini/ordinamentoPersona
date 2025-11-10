@@ -10,31 +10,37 @@ import java.util.List;
 public class OrdinamentoPersona {
 
     public static void main(String[] args) {
-        // Creazione di una lista di persone dalla classe 4C
-        List<Persona> persone = new ArrayList<>();
-        persone.add(new Persona("BOSCHI SAMUELE", LocalDate.of(2007, 3, 26)));
-        persone.add(new Persona("BOSI DAMIANO", LocalDate.of(2007, 8, 6)));
-        persone.add(new Persona("CAMILLI CRISTIANO", LocalDate.of(2007, 1, 5)));
-        persone.add(new Persona("CROCIANI LORENZO", LocalDate.of(2007, 9, 11)));
-        persone.add(new Persona("EL HAOUZI BILAL", LocalDate.of(2007, 9, 15)));
-        persone.add(new Persona("GENNAIOLI FRANCESCO", LocalDate.of(2007, 9, 18)));
-        persone.add(new Persona("MARCELLINI ELIA", LocalDate.of(2007, 3, 6)));
-        persone.add(new Persona("MASSI FRANCESCO", LocalDate.of(2007, 11, 12)));
-        persone.add(new Persona("MERENDELLI SIMONE", LocalDate.of(2007, 10, 12)));
-        persone.add(new Persona("MOSCI CHRISTIAN", LocalDate.of(2007, 11, 11)));
-        persone.add(new Persona("ROSSI LEONARDO", LocalDate.of(2007, 2, 8)));
-        persone.add(new Persona("SHABANI GERTI", LocalDate.of(2007, 6, 6)));
-        persone.add(new Persona("SHABANI RIGON", LocalDate.of(2007, 5, 14)));
-        persone.add(new Persona("SORINI DAMIANO", LocalDate.of(2007, 11, 3)));
-        persone.add(new Persona("VALENTI EDOARDO", LocalDate.of(2006, 1, 3))); // Maggiorenne
+        // Creazione di una lista di studenti dalla classe 4C
+        List<Studente> studenti = new ArrayList<>();
+        studenti.add(new Studente("ARCALENI DANIELE", LocalDate.of(2008, 3, 9)));
+        studenti.add(new Studente("BERNICCHI DAVIDE MARIA", LocalDate.of(2008, 8, 15)));
+        studenti.add(new Studente("BIANCONI YURI NABIL", LocalDate.of(2009, 1, 11)));
+        studenti.add(new Studente("BRACCALENTI LEONARDO", LocalDate.of(2008, 4, 24)));
+        studenti.add(new Studente("CAIBUGATTI RUBEN", LocalDate.of(2009, 1, 21)));
+        studenti.add(new Studente("CASTELLARI LORENZO", LocalDate.of(2008, 8, 21)));
+        studenti.add(new Studente("CUCCHIARINI CESARE", LocalDate.of(2008, 9, 26)));
+        studenti.add(new Studente("FICARRA GABRIELE", LocalDate.of(2008, 11, 22)));
+        studenti.add(new Studente("GROTTELLI GABRIELE", LocalDate.of(2008, 8, 29)));
+        studenti.add(new Studente("LLESHI ALESSANDRO", LocalDate.of(2008, 11, 8)));
+        studenti.add(new Studente("LIN ELENA", LocalDate.of(2007, 10, 16)));
+        studenti.add(new Studente("MIRICA DANIEL", LocalDate.of(2008, 1, 16)));
+        studenti.add(new Studente("MONTEDORI RICCARDO", LocalDate.of(2008, 10, 24)));
+        studenti.add(new Studente("NARDI EDOARDO", LocalDate.of(2008, 3, 17)));
+        studenti.add(new Studente("ONORATI NICOLO'", LocalDate.of(2008, 7, 16)));
+        studenti.add(new Studente("PASQUI FILIPPO", LocalDate.of(2008, 5, 24)));
+        studenti.add(new Studente("PAOLUCCI SARA", LocalDate.of(2008, 7, 1)));
+        studenti.add(new Studente("PECORELLI DAVIDE", LocalDate.of(2008, 12, 11)));
+        studenti.add(new Studente("POLENZANI PIETRO", LocalDate.of(2008, 2, 23)));
+        studenti.add(new Studente("RICCI DAVIDE", LocalDate.of(2008, 3, 16)));
+        studenti.add(new Studente("TRIVELLA AUGUSTO", LocalDate.of(2008, 5, 6)));
 
         // Ordinamento della lista
-        Collections.sort(persone);
+        Collections.sort(studenti);
 
         // Stampa della lista ordinata
-        System.out.println("Persone ordinate per giorno del mese di nascita:");
-        for (Persona persona : persone) {
-            System.out.println(persona);
+        System.out.println("Studenti ordinati per giorno del mese di nascita:");
+        for (Studente studente : studenti) {
+            System.out.println(studente);
         }
     }
     
